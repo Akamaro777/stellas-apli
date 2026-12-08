@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://stellasapli.com/sitemap-index.xml
